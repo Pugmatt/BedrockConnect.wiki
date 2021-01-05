@@ -2,7 +2,7 @@ If BedrockConnect is not working, try the following:
 
 - Check if your current connected network still has the DNS settings set to the BedrockConnect IP
 - Check if the DNS is 100% correct
-- Try reloading the featured server list. In Minecraft, hit B until your back to the main screen, then go back to servers. This will reload the featured servers tab.
+- Try reloading the featured server list a couple of times, as Minecraft itself can glitch when trying to load the featured server list. In Minecraft, hit B until your back to the main screen, then go back to servers. This will reload the featured servers tab.
 - Restart Minecraft
 - Restart your game console
 - If it still doesn't work, wait 5-10 minutes for the DNS Cache to clear
