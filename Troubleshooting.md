@@ -6,7 +6,7 @@ If BedrockConnect is not working, try the following:
 - Restart Minecraft
 - Restart your game console
 - If it still doesn't work, wait 5-10 minutes for the DNS Cache to clear
-- If you made it on the server list and you're trying to join a server, and you get "Can't connect to world", make sure the server you're trying to connect to is Bedrock edition and not Java edition. 
+- If you made it on the server list and you're trying to join a server, and you get "Can't connect to world", make sure the server you're trying to connect to is Bedrock edition and not Java edition. To join Java Edition servers, you will need Geyser: https://www.youtube.com/watch?v=U7dZZ8w7Gi4
 - If the internet on the device appears to not be connecting at all, try changing your secondary DNS to another public DNS, such as 1.1.1.1
 - If none of this works, you might have IPv6 enabled on your network, which can cause issues on Xbox and possibly other game consoles. Here's a tutorial by 
 jbob3mm that shows how to disable this: https://www.youtube.com/watch?v=3FhBEI55__s
