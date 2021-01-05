@@ -11,7 +11,7 @@ If BedrockConnect is not working, try the following:
 - If none of this works, you might have IPv6 enabled on your network, which can cause issues on Xbox and possibly other game consoles. Here's a tutorial by 
 jbob3mm that shows how to disable this: https://www.youtube.com/watch?v=3FhBEI55__s
 
-If the above has been done, you can try hosting a local instance of BedrockConnect:
+If the above has been done and it still isn't working, you can try hosting a local instance of BedrockConnect:
 
 PC: https://www.youtube.com/watch?v=AW5X7-qnvLk
 
