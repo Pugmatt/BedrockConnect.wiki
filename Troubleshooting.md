@@ -14,6 +14,8 @@ jbob3mm that shows how to disable this: https://www.youtube.com/watch?v=3FhBEI55
 If the above has been done, you can try hosting a local instance of BedrockConnect:
 
 PC: https://www.youtube.com/watch?v=AW5X7-qnvLk
+
 Android: https://www.youtube.com/watch?v=ND_VFaAXC8M
+
 iPhone: https://www.youtube.com/watch?v=y2X_hhrsSAk
 
