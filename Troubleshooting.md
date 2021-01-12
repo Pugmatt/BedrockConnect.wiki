@@ -1,5 +1,10 @@
 If BedrockConnect is not working, try the following:
 
+- [Joining the Featured Servers still directs to the actual servers and not the serverlist...](#joining-the-featured-servers-still-directs-to-the-actual-servers-and-not-the-serverlist)
+- [The internet on my console is not working at all now...](#the-internet-on-my-console-is-not-working-at-all-now)
+- [I'm able to get on the BedrockConnect serverlist, but retrieving a "Can't connect to world" when joining a server](#im-able-to-get-on-the-bedrockconnect-serverlist-but-retrieving-a-cant-connect-to-world-when-joining-a-server)
+- [I'm having lag issues or getting disconnected when on or trying to connect to the BedrockConnect serverlist](#im-having-lag-issues-or-getting-disconnected-when-on-or-trying-to-connect-to-the-bedrockconnect-serverlist)
+
 ### Joining the Featured Servers still directs to the actual servers and not the serverlist...
 
 If this happens, try the following:
@@ -23,7 +28,7 @@ If the internet on the device appears to not be connecting at all, try changing 
 - Check if the server you're trying to connect to is actually online or port forwarded correctly.
 
 
-### I'm having lag issues when on the BedrockConnect serverlist
+### I'm having lag issues or getting disconnected when on or trying to connect to the BedrockConnect serverlist
 
 If you're experiencing lag, or getting disconnected from the server often, the BedrockConnect serverlist server might be under heavy traffic at the time or is having trouble because of your location. In this case, you can try connecting to one of the other serverlist servers hosted by the community: https://github.com/Pugmatt/BedrockConnect#publicly-available-bedrockconnect-instances
 
