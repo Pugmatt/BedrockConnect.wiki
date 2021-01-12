@@ -1,17 +1,33 @@
 If BedrockConnect is not working, try the following:
 
+### Joining the Featured Servers still directs to the actual servers and not the serverlist...
+
+If this happens, try the following:
 - Check if your current connected network still has the DNS settings set to the BedrockConnect IP
 - Check if the DNS is 100% correct
 - Try reloading the featured server list a couple of times, as Minecraft itself can glitch when trying to load the featured server list. In Minecraft, hit B until your back to the main screen, then go back to servers. This will reload the featured servers tab.
-- Restart Minecraft
 - Restart your game console
-- If it still doesn't work, wait 5-10 minutes for the DNS Cache to clear
-- If you made it on the server list and you're trying to join a server, and you get "Can't connect to world", make sure the server you're trying to connect to is Bedrock edition and not Java edition. To join Java Edition servers, you will need Geyser: https://www.youtube.com/watch?v=B_oPHl5gz_c
-- If the internet on the device appears to not be connecting at all, try changing your secondary DNS to another public DNS, such as 1.1.1.1
-- If none of this works, you might have IPv6 enabled on your network, which can cause issues on Xbox and possibly other game consoles. Here's a tutorial by 
+- You might have IPv6 enabled on your network, which can cause issues on Xbox and possibly other game consoles. Here's a tutorial by 
 jbob3mm that shows how to disable this: https://www.youtube.com/watch?v=3FhBEI55__s
 
-If the above has been done and it still isn't working, you can try hosting a local instance of BedrockConnect:
+### The internet on my console is not working at all now...
+
+If the internet on the device appears to not be connecting at all, try changing your secondary DNS to another public DNS, such as one of the following:
+- 1.1.1.1
+- 1.0.0.1
+- 8.8.4.4
+- 8.8.8.8
+
+### I'm able to get on the BedrockConnect serverlist, but retrieving a "Can't connect to world" when joining a server
+- Check if the server you're trying to join is on Java Edition. If so, you will need Geyser to join that server: https://www.youtube.com/watch?v=B_oPHl5gz_c
+- Check if the server you're trying to connect to is actually online or port forwarded correctly.
+
+
+### I'm having lag issues when on the BedrockConnect serverlist
+
+If you're experiencing lag, or getting disconnected from the server often, the BedrockConnect serverlist server might be under heavy traffic at the time or is having trouble because of your location. In this case, you can try connecting to one of the other serverlist servers hosted by the community: https://github.com/Pugmatt/BedrockConnect#publicly-available-bedrockconnect-instances
+
+If you're still experiencing issues, you can try hosting a local instance of BedrockConnect:
 
 PC: https://www.youtube.com/watch?v=AW5X7-qnvLk
 
