@@ -15,7 +15,7 @@ Run: ```sudo install-bind.sh [IP]```
 
 [BCIP] - Replace with public IP of your network that players will use
 
-### Download and run 
+### Download and run BedrockConnect
 Download the latest "BedrockConnect-1.0-SNAPSHOT.jar" from: https://github.com/Pugmatt/BedrockConnect/releases
 
 Run: ```java -jar BedrockConnect-1.0-SNAPSHOT.jar nodb=true```
