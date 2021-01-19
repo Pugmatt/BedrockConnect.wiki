@@ -6,7 +6,7 @@ To install Java 8:
 
 Ubuntu: ```sudo apt install openjdk-8-jre-headless```
 
-CentOS: ```sudo yum install java-1.8.0-openjdk-devel```
+CentOS: ```sudo yum install java-1.8.0-openjdk```
 
 ### Install BIND9
 Download the following script: https://raw.githubusercontent.com/Pugmatt/BedrockConnect/master/scripts/install-bind.sh
