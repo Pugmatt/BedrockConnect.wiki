@@ -16,6 +16,10 @@ If this happens, try the following:
 - You might have IPv6 enabled on your network, which can cause issues on Xbox and possibly other game consoles. Here's a tutorial by 
 jbob3mm that shows how to disable this: https://www.youtube.com/watch?v=3FhBEI55__s
 
+### It shows "Coming Soon" in the servers tab
+
+Try signing out of your Microsoft account ingame, and signing back in.
+
 ### The internet on my console is not working at all now...
 
 If the internet on the device appears to not be connecting at all, try changing your secondary DNS to another public DNS, such as one of the following:
