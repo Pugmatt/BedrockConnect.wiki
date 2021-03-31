@@ -1,6 +1,7 @@
 If BedrockConnect is not working, try the following:
 
 - [Joining the Featured Servers still directs to the actual servers and not the serverlist...](#joining-the-featured-servers-still-directs-to-the-actual-servers-and-not-the-serverlist)
+- [It shows "Coming Soon" in the servers tab](#it-shows-coming-soon-in-the-servers-tab)
 - [The internet on my console is not working at all now...](#the-internet-on-my-console-is-not-working-at-all-now)
 - [I'm able to get on the BedrockConnect serverlist, but retrieving a "Can't connect to world" when joining a server](#im-able-to-get-on-the-bedrockconnect-serverlist-but-retrieving-a-cant-connect-to-world-when-joining-a-server)
 - [I'm having connection issues on PS4](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#im-having-connection-issues-on-ps4)
