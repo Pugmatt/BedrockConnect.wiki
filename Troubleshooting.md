@@ -23,9 +23,9 @@ Or try hosting a local instance of BedrockConnect:
 
 PC: https://www.youtube.com/watch?v=AW5X7-qnvLk
 
-Android: https://www.youtube.com/watch?v=ND_VFaAXC8M
+Android (PS4/Xbox Only): https://www.youtube.com/watch?v=ND_VFaAXC8M
 
-iPhone: https://www.youtube.com/watch?v=y2X_hhrsSAk
+iPhone (PS4/Xbox Only): https://www.youtube.com/watch?v=y2X_hhrsSAk
 
 ### It shows "Coming Soon" in the servers tab
 
@@ -68,7 +68,7 @@ If you're still experiencing issues, you can try hosting a local instance of Bed
 
 PC: https://www.youtube.com/watch?v=AW5X7-qnvLk
 
-Android: https://www.youtube.com/watch?v=ND_VFaAXC8M
+Android (PS4/Xbox Only): https://www.youtube.com/watch?v=ND_VFaAXC8M
 
-iPhone: https://www.youtube.com/watch?v=y2X_hhrsSAk
+iPhone (PS4/Xbox Only): https://www.youtube.com/watch?v=y2X_hhrsSAk
 
