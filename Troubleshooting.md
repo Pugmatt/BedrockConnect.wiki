@@ -17,6 +17,16 @@ If this happens, try the following:
 - You might have IPv6 enabled on your network, which can cause issues on Xbox and possibly other game consoles. Here's a tutorial by 
 jbob3mm that shows how to disable this: https://www.youtube.com/watch?v=3FhBEI55__s
 
+If you're still having issues, you can try one of the other hosted BedrockConnect instances: https://github.com/Pugmatt/BedrockConnect#publicly-available-bedrockconnect-instances
+
+Or try hosting a local instance of BedrockConnect:
+
+PC: https://www.youtube.com/watch?v=AW5X7-qnvLk
+
+Android: https://www.youtube.com/watch?v=ND_VFaAXC8M
+
+iPhone: https://www.youtube.com/watch?v=y2X_hhrsSAk
+
 ### It shows "Coming Soon" in the servers tab
 
 Try signing out of your Microsoft account ingame, and signing back in.
