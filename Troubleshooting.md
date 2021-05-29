@@ -15,7 +15,7 @@ If this happens, try the following:
 - Try reloading the featured server list a couple of times, as Minecraft itself can glitch when trying to load the featured server list. In Minecraft, hit B until your back to the main screen, then go back to servers. This will reload the featured servers tab.
 - Restart your game console
 - You might have IPv6 enabled on your network, which can cause issues on Xbox and possibly other game consoles. Here's a tutorial by 
-jbob3mm that shows how to disable this: https://www.youtube.com/watch?v=3FhBEI55__s
+jbob3mm that shows how to disable this: https://www.youtube.com/watch?v=3FhBEI55__s (Or, if an option on your router, you can set your router's DNS settings to the BedrockConnect DNS)
 
 If you're still having issues, you can try one of the other hosted BedrockConnect instances: https://github.com/Pugmatt/BedrockConnect#publicly-available-bedrockconnect-instances
 
