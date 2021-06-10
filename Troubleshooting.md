@@ -1,3 +1,11 @@
+**-- 1.17 NOTICE --** _If you have been receiving "Unable to Connect to World" since updating to 1.17, this is a bug in Minecraft, not BedrockConnect. The current workaround until Mojang fixes the bug is the following:_
+
+_1. Enable local mode via the Y-button on the title screen._
+_2. Reenable online mode and wait until you logged into your Microsoft Account_
+_3. Switch to the Server-Tab and choose any Server you like._
+_4. Wait until there's a number at Ping._
+_5. Connect and it should work now._
+
 If BedrockConnect is not working, try the following:
 
 - [Joining the Featured Servers still directs to the actual servers and not the serverlist...](#joining-the-featured-servers-still-directs-to-the-actual-servers-and-not-the-serverlist)
