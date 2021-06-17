@@ -73,6 +73,10 @@ This is not an error of BedrockConnect but from the Minecraft Bedrock Server, th
 
 While this bug is unresolved, there is NO way to run BedrockConnect on any server that has an actively running instance of the Minecraft Bedrock Server.
 
+### Will I get banned for using this tool?
+
+This is an unofficial tool used to bypass an unsupported feature on Microsoft/Mojang's end. Use this tool at your own risk. Hundreds of thousands of players have used this service, and there haven't been any reported scenarios about anyone getting banned or systems getting bricked. That being said, nothing is guaranteed about what companies are going to do in the future, and we don't have this kind of knowledge. So use at your own risk and own discretion.
+
 
 ### I'm having lag issues or getting disconnected when on or trying to connect to the BedrockConnect serverlist
 
