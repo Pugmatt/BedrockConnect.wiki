@@ -53,7 +53,7 @@ If the internet on the device appears to not be connecting at all, try changing 
 - 8.8.4.4
 - 8.8.8.8
 
-### I'm able to get on the BedrockConnect serverlist, but retrieving a "Can't connect to world" when joining a server
+### I'm able to get on the BedrockConnect serverlist, but retrieving a "Can't connect to world"/"Unable to connect to world" when joining a server
 - Check if the server you're trying to join is on Java Edition. If so, you will need Geyser/GeyserConnect to join that server: https://www.youtube.com/watch?v=B_oPHl5gz_c
 - Check if the server you're trying to connect to is actually online or port forwarded correctly.
 
