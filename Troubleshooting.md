@@ -1,15 +1,3 @@
-**-- 1.17 NOTICE --** _If you have been receiving "Unable to Connect to World" since updating to 1.17, this is a bug in Minecraft, not BedrockConnect. The current workaround until Mojang fixes the bug is the following:_
-
-_1. Enable local mode via the Y-button on the title screen._
-
-_2. Reenable online mode and wait until you logged into your Microsoft Account_
-
-_3. Switch to the Server-Tab and choose any Server you like._
-
-_4. Wait until there's a number at Ping._
-
-_5. Connect and it should work now._
-
 If BedrockConnect is not working, try the following:
 
 - [Joining the Featured Servers still directs to the actual servers and not the serverlist...](#joining-the-featured-servers-still-directs-to-the-actual-servers-and-not-the-serverlist)
@@ -31,6 +19,7 @@ If this happens, try the following:
 - You might have IPv6 enabled on your network, which can cause issues on Xbox and possibly other game consoles, as they don't support custom IPv6 DNS's to be set. You have two options:
   * Disable IPv6 on your router, if possible. Here's a tutorial by jbob3mm that shows how to disable this: https://www.youtube.com/watch?v=3FhBEI55__s
   * Set the DNS directly in your router settings, using 2001:19f0:4009:4126:5400:00ff:fe22:0d52 as the primary, and 2001:4860:4860::8888 as the secondary (or any other popular DNS that supports IPv6 for the secondary)
+- Your network might be blocking the DNS. In which case, you can try setting the DNS directly in your router's settings. Where to set this would depend on what brand of router you have. (e.g. Netgear, TP-Link, etc) You can try googling "_[your router brand here]_ router how to set dns in router settings"
 
 
 If you're still having issues, you can try one of the other hosted BedrockConnect instances: https://github.com/Pugmatt/BedrockConnect#publicly-available-bedrockconnect-instances
