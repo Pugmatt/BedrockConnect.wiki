@@ -24,7 +24,15 @@ If this happens, try the following:
 
 If you're still having issues, you can try one of the other hosted BedrockConnect instances: https://github.com/Pugmatt/BedrockConnect#publicly-available-bedrockconnect-instances
 
-Or try hosting a local instance of BedrockConnect:
+If on Xbox/PS4/PS5, you can also join BedrockConnect through a LAN connection. This can be setup by doing the following:
+
+- On PC, Mac, or Linux, download this JAR: https://github.com/Pugmatt/BedrockConnect/releases
+- Make sure Java 8 or higher is installed.
+- In command prompt or terminal, run the following command:
+  ```java -jar BedrockConnect-1.0-SNAPSHOT.jar nodb=true```
+- When in Minecraft on Xbox, go to the "Friends" tab, and the server-list server should be showing under LAN servers and available to join.
+
+Other local instance tutorials for BedrockConnect:
 
 PC: https://www.youtube.com/watch?v=AW5X7-qnvLk
 
