@@ -34,7 +34,7 @@ If on Xbox/PS4/PS5, you can also join BedrockConnect through a LAN connection. T
 
 Other local instance tutorials for BedrockConnect:
 
-PC: https://www.youtube.com/watch?v=AW5X7-qnvLk
+PC (With DNS): https://www.youtube.com/watch?v=AW5X7-qnvLk
 
 Android (PS4/Xbox Only): https://www.youtube.com/watch?v=ND_VFaAXC8M
 
