@@ -42,7 +42,13 @@ iPhone (PS4/Xbox Only): https://www.youtube.com/watch?v=y2X_hhrsSAk
 
 ### It shows "Coming Soon" in the servers tab
 
-Try signing out of your Microsoft account ingame, and signing back in.
+This is a Minecraft game bug, usually on the Switch version.
+
+You can try the following to fix it:
+
+- Signing out of your Microsoft account ingame, and signing back in.
+- You can also try reloading the "Servers" tab by hitting B (when in the "Servers" tab) until you're back to the main screen, then go back to servers, and try that a couple of times until it hopefully works.
+- Restarting the game
 
 ### The internet on my console is not working at all now...
 
