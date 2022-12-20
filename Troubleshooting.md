@@ -31,7 +31,7 @@ If on Xbox/PS4/PS5, you can also join BedrockConnect through a LAN connection. T
 - In command prompt or terminal, run the following command:
   ```java -jar BedrockConnect-1.0-SNAPSHOT.jar nodb=true```
 - Make sure the computer running the BedrockConnect JAR is on the same network as your game console
-- When in Minecraft on Xbox, go to the "Friends" tab, and the server-list server should be showing under LAN servers and available to join.
+- When in Minecraft on the game console, go to the "Friends" tab, and the server-list server should be showing under LAN servers and available to join.
 
 Other local instance tutorials for BedrockConnect:
 
