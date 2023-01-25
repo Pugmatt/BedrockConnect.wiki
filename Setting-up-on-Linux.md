@@ -21,4 +21,4 @@ Download the latest "BedrockConnect-1.0-SNAPSHOT.jar" from: https://github.com/P
 Run: ```java -jar BedrockConnect-1.0-SNAPSHOT.jar nodb=true```
 
 
-Everything should then be correctly up and running. You would then set your DNS on your devices to the public IP address that you have the server running on.
+Everything should then be correctly up and running. You would then set the primary DNS on your devices to the public IP address that you have the server running on, and the secondary DNS to a well-known DNS such as ```8.8.8.8```.
