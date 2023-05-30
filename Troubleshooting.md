@@ -8,6 +8,7 @@ If BedrockConnect is not working, try the following:
 - [I can't start BedrockConnect on a Linux server that is also running the offical Minecraft Bedrock Server](#i-cant-start-bedrockconnect-on-a-linux-server-that-is-also-running-the-offical-minecraft-bedrock-server)
 - [Will I get banned for using this tool?](#will-i-get-banned-for-using-this-tool)
 - [I'm having lag issues or getting disconnected when on or trying to connect to the BedrockConnect serverlist](#im-having-lag-issues-or-getting-disconnected-when-on-or-trying-to-connect-to-the-bedrockconnect-serverlist)
+- [When on a beta version of Minecraft, I cannot connect.](#when-on-a-beta-version-of-minecraft-i-cannot-connect)
 
 ### Joining the Featured Servers still directs to the actual servers and not the serverlist...
 
