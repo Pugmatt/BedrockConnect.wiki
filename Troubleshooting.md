@@ -98,6 +98,6 @@ Android (PS4/PS5/Xbox Only): https://www.youtube.com/watch?v=ND_VFaAXC8M
 
 iPhone (PS4/PS5/Xbox Only): https://www.youtube.com/watch?v=y2X_hhrsSAk
 
-### When on a beta version of Minecraft, I cannot connect.
+### When on a beta/preview version of Minecraft, I cannot connect.
 
-Beta versions are currently not supported. The library BedrockConnect uses for protocol does not actively support beta versions, as these versions are prone to change quickly before the Protocol code can be updated. To ensure things stay stable, we only release updates for release versions.
+Beta and Preview versions are currently not supported. The library BedrockConnect uses for protocol does not actively support beta versions, as these versions are prone to change quickly before the Protocol code can be updated. To ensure things stay stable, we only release updates for release versions.
