@@ -1,0 +1,1 @@
+* [Adguard Home for DNS](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
