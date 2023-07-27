@@ -15,6 +15,8 @@ Run: ```sudo install-bind.sh [IP]```
 
 [BCIP] - Replace with public IP of your network that players will use
 
+(If this server is made to be accessed outside of the Linux server's network, make sure port 53 is opened)
+
 ### Download and run BedrockConnect
 Download the latest "BedrockConnect-1.0-SNAPSHOT.jar" from: https://github.com/Pugmatt/BedrockConnect/releases
 
