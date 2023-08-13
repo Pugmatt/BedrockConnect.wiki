@@ -103,7 +103,7 @@ iPhone (PS4/PS5/Xbox Only): https://www.youtube.com/watch?v=y2X_hhrsSAk
 
 Beta and Preview versions are currently not supported. The library BedrockConnect uses for protocol does not actively support beta versions, as these versions are prone to change quickly before the Protocol code can be updated. To ensure things stay stable, we only release updates for release versions.
 
-## I'm having issues on the Hive connecting to other regions
+### I'm having issues on the Hive connecting to other regions
 
 You may notice that when joining the Hive through BedrockConnect, it will connect you to a server region of the Hive that is not your own. Unfortunately, we can't do anything really about it initially connecting to the different region, due to how the connection to the server works for featured servers on BedrockConnect (Grabs the IP address from the featured server's IP domain on the BedrockConnect host server's end) But, there are solutions to connect to the other regions:
 
