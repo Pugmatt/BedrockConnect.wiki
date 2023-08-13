@@ -5,6 +5,7 @@ If BedrockConnect is not working, try the following:
 - [The internet on my console is not working at all now...](#the-internet-on-my-console-is-not-working-at-all-now)
 - [I'm able to get on the BedrockConnect serverlist, but retrieving a "Can't connect to world"/"Unable to connect to world" when joining a server](#im-able-to-get-on-the-bedrockconnect-serverlist-but-retrieving-a-cant-connect-to-worldunable-to-connect-to-world-when-joining-a-server)
 - [I'm having connection issues on PS4](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#im-having-connection-issues-on-ps4)
+- [I'm having issues on the Hive connecting to other regions](#im-having-issues-on-the-hive-connecting-to-other-regions)
 - [I can't start BedrockConnect on a Linux server that is also running the offical Minecraft Bedrock Server](#i-cant-start-bedrockconnect-on-a-linux-server-that-is-also-running-the-offical-minecraft-bedrock-server)
 - [Will I get banned for using this tool?](#will-i-get-banned-for-using-this-tool)
 - [I'm having lag issues or getting disconnected when on or trying to connect to the BedrockConnect serverlist](#im-having-lag-issues-or-getting-disconnected-when-on-or-trying-to-connect-to-the-bedrockconnect-serverlist)
@@ -101,3 +102,14 @@ iPhone (PS4/PS5/Xbox Only): https://www.youtube.com/watch?v=y2X_hhrsSAk
 ### When on a beta/preview version of Minecraft, I cannot connect.
 
 Beta and Preview versions are currently not supported. The library BedrockConnect uses for protocol does not actively support beta versions, as these versions are prone to change quickly before the Protocol code can be updated. To ensure things stay stable, we only release updates for release versions.
+
+## I'm having issues on the Hive connecting to other regions
+
+You may notice that when joining the Hive through BedrockConnect, it will connect you to a server region of the Hive that is not your own. Unfortunately, we can't do anything really about it initially connecting to the different region, due to how the connection to the server works for featured servers on BedrockConnect (Grabs the IP address from the featured server's IP domain on the BedrockConnect host server's end) But, there are solutions to connect to the other regions:
+
+- (Only available on some BedrockConnect DNS instances) When in the Hive hub, closely behind where you spawn you should see a "Region Selector". From here you can select the region you want to connect to
+  - If you would like to have the above solution working on your self-hosted instance, please follow this guide from the wiki
+- Or, while on the BedrockConnect serverlist, you can add the specific region version of the Hive to your server list. The following should work as of writing this:
+  - hivebedrock.us (U.S.)
+  - sg.hivebedrock.network (Asia)
+  - fr.hivebedrock.network (Europe)
