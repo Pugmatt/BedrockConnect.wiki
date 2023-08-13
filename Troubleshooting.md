@@ -108,7 +108,7 @@ Beta and Preview versions are currently not supported. The library BedrockConnec
 You may notice that when joining the Hive through BedrockConnect, it will connect you to a server region of the Hive that is not your own. Unfortunately, we can't do anything really about it initially connecting to the different region, due to how the connection to the server works for featured servers on BedrockConnect (Grabs the IP address from the featured server's IP domain on the BedrockConnect host server's end) But, there are solutions to connect to the other regions:
 
 - (Only available on some BedrockConnect DNS instances) When in the Hive hub, closely behind where you spawn you should see a "Region Selector". From here you can select the region you want to connect to
-  - If you would like to have the above solution working on your self-hosted instance, please follow this guide from the wiki
+  - If you would like to have the above solution working on your self-hosted instance, please follow [this guide from the wiki](https://github.com/Pugmatt/BedrockConnect/wiki/Other-Guides#fix-region-selector-on-the-hive-on-self-hosted-instance)
 - Or, while on the BedrockConnect serverlist, you can add the specific region version of the Hive to your server list. The following should work as of writing this:
   - hivebedrock.us (U.S.)
   - sg.hivebedrock.network (Asia)
