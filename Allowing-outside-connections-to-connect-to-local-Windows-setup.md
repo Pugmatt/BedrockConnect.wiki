@@ -7,7 +7,7 @@ How to make your instance public:
 - Port forward ports 53 and 19132 on your router/network
 - Referencing back to the original video, when reaching the prompt "Which IP should be used for the DNS records:" when launching BedrockConnect, enter your PUBLIC IP address (https://whatismyipaddress.com/) instead of a local/internal IPv4 address
 
-Once both the above steps are done and the DNS software + BedrockConnect is running, and if all steps were followed correctly, your friends should then be able to set their game console's DNS to your public IP address, and connect through the usual method.
+Once both the above steps are done and the DNS software + BedrockConnect is running, and if all steps were followed correctly, your friends or any outside connections should then be able to set their game console's DNS to your public IP address, and connect through the usual method.
 
 If you are also planning to use this for your own personal use inside the same network (if your game console and BedrockConnect setup is on the same network), keep reading below.
 
