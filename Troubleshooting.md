@@ -4,7 +4,7 @@ If BedrockConnect is not working, try the following:
 - [It shows "Coming Soon" in the servers tab](#it-shows-coming-soon-in-the-servers-tab)
 - [The internet on my console is not working at all now...](#the-internet-on-my-console-is-not-working-at-all-now)
 - [I'm able to get on the BedrockConnect serverlist, but retrieving a "Can't connect to world"/"Unable to connect to world" when joining a server](#im-able-to-get-on-the-bedrockconnect-serverlist-but-retrieving-a-cant-connect-to-worldunable-to-connect-to-world-when-joining-a-server)
-- [I'm having connection issues on PS4](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#im-having-connection-issues-on-ps4)
+- [I'm having connection issues on PS4/PS5](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#im-having-connection-issues-on-ps4ps5)
 - [I'm having issues on the Hive connecting to other regions](#im-having-issues-on-the-hive-connecting-to-other-regions)
 - [I can't start BedrockConnect on a Linux server that is also running the offical Minecraft Bedrock Server](#i-cant-start-bedrockconnect-on-a-linux-server-that-is-also-running-the-offical-minecraft-bedrock-server)
 - [Will I get banned for using this tool?](#will-i-get-banned-for-using-this-tool)
@@ -66,11 +66,11 @@ If the internet on the device appears to not be connecting at all, try changing 
 - Check if the server you're trying to join is on Java Edition. If so, you will need Geyser/GeyserConnect to join that server: https://www.youtube.com/watch?v=B_oPHl5gz_c
 - Check if the server you're trying to connect to is actually online or port forwarded correctly.
 
-### I'm having connection issues on PS4
+### I'm having connection issues on PS4/PS5
 
-The main DNS 104.238.130.180 seems to have trouble on PS4, most likely due to heavy traffic. In this case, you can try connecting to one of the other serverlist servers hosted by the community: https://github.com/Pugmatt/BedrockConnect#publicly-available-bedrockconnect-instances
+The main DNS 104.238.130.180 seems to have trouble on PS4/PS5, most likely due to heavy traffic. In this case, you can try connecting to one of the other serverlist servers hosted by the community: https://github.com/Pugmatt/BedrockConnect#publicly-available-bedrockconnect-instances
 
-### I can't start BedrockConnect on a Linux server that is also running the offical Minecraft Bedrock Server
+### I can't start BedrockConnect on a Linux server that is also running the official Minecraft Bedrock Server
 
 For BedrockConnect to work correctly with any consoles, it needs to run on the default UDP/IP ports of the Bedrock Server, which are 19132 for IPv4 and 19133 for IPv6.
 
