@@ -11,6 +11,8 @@ Once both the above steps are done and the DNS software + BedrockConnect is runn
 
 If you are also planning to use this for your own personal use inside the same network (if your game console and BedrockConnect setup is on the same network), keep reading below.
 
+### Making it so local/LAN devices can still connect
+
 If your router supports NAT loopback (devices on LAN can access another machine on the LAN via the external IP address), then it shouldn't be an issue, and you should be able to connect as usual. If you try connecting to your BedrockConnect instance using the DNS method, and with the public IP address set in the previous step stated before, and it works, then most likely NAT loopback is enabled and you're good to go.
 
 If you aren't able to connect from a device on the same network, but your friends outside of your network are able to, NAT loopback might not be enabled or possible on your router. In which case you have a couple of options:
