@@ -7,7 +7,7 @@ The settings listed below are now considered deprecated. Although they still fun
 
 These changes only affect setups using a database. Any BedrockConnect setups currently not using a database by setting *nodb* to true, do not technically need to make any changes. Those setups will continue to not use a database in future releases, the *nodb* portion will eventually just be redundant.
 
-Any BedrockConnect setups utilizing a database in their setup should replace their current database settings with the following to ensure your database configuration is retained:
+Any BedrockConnect setups utilizing a MySQL database in their setup should replace their current database settings with the following to ensure your database configuration is retained:
 
 - db_type: mysql       
 *("mysql" is currently the default value for db_type, but planned to change to "none" in a future update. So it's recommended to have this manually set to **mysql** in your settings to prepare for the change)*
