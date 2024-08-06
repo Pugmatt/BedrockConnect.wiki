@@ -71,6 +71,8 @@ If the internet on the device appears to not be connecting at all, try changing 
 
 The main DNS 104.238.130.180 seems to have trouble on PS4/PS5, most likely due to heavy traffic. In this case, you can try connecting to one of the other serverlist servers hosted by the community: https://github.com/Pugmatt/BedrockConnect#publicly-available-bedrockconnect-instances
 
+Alternately, you can also join through the ["Add Friend" method](https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#add-friend-method) instead of the DNS method.
+
 ### I can't start BedrockConnect on a Linux server that is also running the official Minecraft Bedrock Server
 
 For BedrockConnect to work correctly with any consoles, it needs to run on the default UDP/IP ports of the Bedrock Server, which are 19132 for IPv4 and 19133 for IPv6.
