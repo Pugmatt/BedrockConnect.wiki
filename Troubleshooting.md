@@ -13,7 +13,9 @@ If BedrockConnect is not working, try the following:
 
 ### Joining the Featured Servers still directs to the actual servers and not the serverlist...
 
-If this happens, try the following:
+If you are currently using the DNS method, we have a new method to connect to the BedrockConnect instance, through the ["Add Friend" method](https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#add-friend-method)
+
+Or if you'd prefer to continue using the DNS method, try the following:
 - Make sure you are not connecting to "CubeCraft" in order to enter the serverlist. The redirection for this server was recently removed from the DNS, so you will need to try connecting to one of the other featured servers in order to connect.
 - Check if your current connected network still has the DNS settings set to the BedrockConnect IP
 - Check if the DNS is 100% correct
@@ -23,8 +25,6 @@ If this happens, try the following:
   * Disable IPv6 on your router, if possible. Here's a tutorial by jbob3mm that shows how to disable this: https://www.youtube.com/watch?v=3FhBEI55__s
   * Set the DNS directly in your router settings, using 2001:19f0:4009:4126:5400:00ff:fe22:0d52 as the primary, and 2001:4860:4860::8888 as the secondary (or any other popular DNS that supports IPv6 for the secondary)
 - Your network might be blocking the DNS. In which case, you can try setting the DNS directly in your router's settings. Where to set this would depend on what brand of router you have. (e.g. Netgear, TP-Link, etc) You can try googling "_[your router brand here]_ router how to set dns in router settings"
-
-Alternately, you can also join through the ["Add Friend" method](https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#add-friend-method) to connect the main BedrockConnect instance
 
 If you're still having issues, you can try one of the other hosted BedrockConnect instances: https://github.com/Pugmatt/BedrockConnect#publicly-available-bedrockconnect-instances
 
