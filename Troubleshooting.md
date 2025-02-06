@@ -13,7 +13,7 @@ If BedrockConnect is not working, try the following:
 
 ### Joining the Featured Servers still directs to the actual servers and not the serverlist...
 
-If you are currently using the DNS method, we have a new method to connect to the BedrockConnect instance, through the ["Add Friend" method](https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#add-friend-method)
+**_NOTE: If you are currently using the DNS method, we have a new method to connect to the BedrockConnect instance, through the ["Add Friend" method](https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#add-friend-method)_**
 
 Or if you'd prefer to continue using the DNS method, try the following:
 - Make sure you are not connecting to "CubeCraft" in order to enter the serverlist. The redirection for this server was recently removed from the DNS, so you will need to try connecting to one of the other featured servers in order to connect.
