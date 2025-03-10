@@ -1,4 +1,4 @@
-The following guide will show you how to get BedrockConnect up and running along with a way to connect to BedrockConnect on console (Through a DNS server or Friend Method)
+The following guide will show you how to get BedrockConnect up and running along with a way to connect to BedrockConnect on console (Through 'Add Friend' method or DNS method)
 
 ### Install Java
 
