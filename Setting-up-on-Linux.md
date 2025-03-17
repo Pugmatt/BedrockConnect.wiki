@@ -21,7 +21,7 @@ Next you will need to setup the method of connection to the BedrockConnect insta
 
 <details><summary>'Add Friend' Method (Click to expand)</summary>
 
-Download and setup the software MCXboxBroadcaster from this repository: https://github.com/MCXboxBroadcast/Broadcaster#Installation
+Download and setup the software MCXboxBroadcast from this repository: https://github.com/MCXboxBroadcast/Broadcaster#Installation
 
 In the generated config.yml, set the target server ip and port to the public IP of your network that's pointing to your running BedrockConnect instance.
 
