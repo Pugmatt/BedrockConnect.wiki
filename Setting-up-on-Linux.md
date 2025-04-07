@@ -41,6 +41,6 @@ Run: ```sudo install-bind.sh [IP]```
 
 **NOTE:** If you are hosting your DNS server to the public, it is highly recommended that recursion on the DNS server stays disabled, in order to mitigate possible DNS amplification attacks. (The install-bind.sh script has recursion disabled by default)
 
-For connecting through the DNS method, you would then set the primary DNS on your devices to the public IP address that you have the server running on, and the secondary DNS to a well-known DNS such as ```8.8.8.8``
+For connecting through the DNS method, you would then set the primary DNS on your devices to the public IP address that you have the server running on, and the secondary DNS to a well-known DNS such as 8.8.8.8
 
 </details>
