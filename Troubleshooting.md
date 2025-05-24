@@ -1,6 +1,9 @@
-If BedrockConnect is not working, try the following:
+If BedrockConnect is not working, try following tips listed on this page
 
-# General Issues
+- [General Issues](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#general-issues)
+- [DNS Method Issues](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#dns-method-issues)
+
+# General issues
 - [I'm able to get on the BedrockConnect serverlist, but retrieving a "Can't connect to world"/"Unable to connect to world" when joining a server](#im-able-to-get-on-the-bedrockconnect-serverlist-but-retrieving-a-cant-connect-to-worldunable-to-connect-to-world-when-joining-a-server)
 - [I'm having lag issues or getting disconnected when on or trying to connect to the BedrockConnect serverlist](#im-having-lag-issues-or-getting-disconnected-when-on-or-trying-to-connect-to-the-bedrockconnect-serverlist)
 - [When on a beta version of Minecraft, I cannot connect.](#when-on-a-beta-version-of-minecraft-i-cannot-connect)
@@ -45,7 +48,7 @@ While this bug is unresolved, there is NO way to run BedrockConnect on any serve
 
 This is an unofficial tool used to bypass an unsupported feature on Microsoft/Mojang's end. Use this tool at your own risk. Hundreds of thousands of players have used this service, and there haven't been any reported scenarios about anyone getting banned or systems getting bricked. That being said, nothing is guaranteed about what companies are going to do in the future, and we don't have this kind of knowledge. So use at your own risk and own discretion.
 
-# DNS Method troubleshooting
+# DNS Method issues
 
 - [Joining the Featured Servers still directs to the actual servers and not the serverlist...](#joining-the-featured-servers-still-directs-to-the-actual-servers-and-not-the-serverlist)
 - [It shows "Coming Soon" in the servers tab](#it-shows-coming-soon-in-the-servers-tab)
