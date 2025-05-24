@@ -50,6 +50,9 @@ This is an unofficial tool used to bypass an unsupported feature on Microsoft/Mo
 
 # DNS Method issues
 
+**_NOTE: If you are currently using the DNS method and can't get it working, we also have the ["Add Friend" method](https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#add-friend-method)_**
+Or if you'd prefer to continue using the DNS method, read on:
+
 - [Joining the Featured Servers still directs to the actual servers and not the serverlist...](#joining-the-featured-servers-still-directs-to-the-actual-servers-and-not-the-serverlist)
 - [It shows "Coming Soon" in the servers tab](#it-shows-coming-soon-in-the-servers-tab)
 - [The internet on my console is not working at all now...](#the-internet-on-my-console-is-not-working-at-all-now)
@@ -59,9 +62,6 @@ This is an unofficial tool used to bypass an unsupported feature on Microsoft/Mo
 
 ### Joining the Featured Servers still directs to the actual servers and not the serverlist...
 
-**_NOTE: If you are currently using the DNS method, we have a new method to connect to the BedrockConnect instance, through the ["Add Friend" method](https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#add-friend-method)_**
-
-Or if you'd prefer to continue using the DNS method, try the following:
 - Make sure you are not connecting to "CubeCraft" in order to enter the serverlist. The redirection for this server was recently removed from the DNS, so you will need to try connecting to one of the other featured servers in order to connect.
 - Check if your current connected network still has the DNS settings set to the BedrockConnect IP
 - Check if the DNS is 100% correct
