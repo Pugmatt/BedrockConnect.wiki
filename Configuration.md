@@ -10,7 +10,7 @@ server_limit: 100
 
 - Environment variables. Any setting can be defined through an environment variable, as long as it's prefixed with ```BC_``` (e.g. ```BC_USER_SERVERS```, ```BC_SERVER_LIMIT```, etc)
 
-The following is the full list of settings available:
+# List of settings
 
 | Setting             | Description                                                                                                                                                                                                                      | Default Value   |
 |---------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
@@ -37,7 +37,7 @@ The following is the full list of settings available:
 | packet_limit        | Number of datagram packets each address can send within one tick (10ms)                                                                                                                                                          | 200             |
 | global_packet_limit | Number of all datagrams that will be handled within one tick (10ms) before server starts dropping any incoming data.                                                                                                             | 100000          |
 
-# Defining your own custom servers
+# Defining custom servers
 
 When hosting your own serverlist server, you add your own custom servers to the top of the serverlist for all players. To get started, create a JSON file and follow this format:
 ```json
@@ -91,7 +91,7 @@ Then, set ```custom_servers``` in your BedrockConnect [configuration](#configura
 
 The icon URL is not required, if omitted it will show the default icon.
 
-# Change wording of serverlist
+# Customize wording/language
 
 For cases where you want to change the wording/language of your BedrockConnect server, you can do this by creating a JSON file in the same directory as the BedrockConnect JAR. The contents of this file should contain the parts of the wording you want to overwrite. 
 
