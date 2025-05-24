@@ -72,24 +72,7 @@ Or if you'd prefer to continue using the DNS method, read on:
   * Set the DNS directly in your router settings, using 2001:19f0:4009:4126:5400:00ff:fe22:0d52 as the primary, and 2001:4860:4860::8888 as the secondary (or any other popular DNS that supports IPv6 for the secondary)
 - Your network might be blocking the DNS. In which case, you can try setting the DNS directly in your router's settings. Where to set this would depend on what brand of router you have. (e.g. Netgear, TP-Link, etc) You can try googling "_[your router brand here]_ router how to set dns in router settings"
 
-If you're still having issues, you can try one of the other hosted BedrockConnect instances: https://github.com/Pugmatt/BedrockConnect#publicly-available-bedrockconnect-instances
-
-If on Xbox/PS4/PS5, you can also join BedrockConnect through a LAN connection. This can be setup by doing the following:
-
-- On PC, Mac, or Linux, download this JAR: https://github.com/Pugmatt/BedrockConnect/releases
-- Make sure Java 8 or higher is installed.
-- In command prompt or terminal, run the following command:
-  ```java -jar BedrockConnect-1.0-SNAPSHOT.jar nodb=true```
-- Make sure the computer running the BedrockConnect JAR is on the same network as your game console
-- When in Minecraft on the game console, go to the "Friends" tab, and the server-list server should be showing under LAN servers and available to join.
-
-Other local instance tutorials for BedrockConnect:
-
-PC (With DNS): https://www.youtube.com/watch?v=AW5X7-qnvLk
-
-Android (PS4/PS5/Xbox Only): https://www.youtube.com/watch?v=ND_VFaAXC8M
-
-iPhone (PS4/PS5/Xbox Only): https://www.youtube.com/watch?v=y2X_hhrsSAk
+If you're still having issues, you can also try one of the other hosted BedrockConnect instances: https://github.com/Pugmatt/BedrockConnect#publicly-available-bedrockconnect-instances
 
 ### It shows "Coming Soon" in the servers tab
 
