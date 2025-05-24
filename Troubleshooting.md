@@ -1,15 +1,40 @@
 If BedrockConnect is not working, try the following:
 
+# General Issues
+- [I'm able to get on the BedrockConnect serverlist, but retrieving a "Can't connect to world"/"Unable to connect to world" when joining a server](#im-able-to-get-on-the-bedrockconnect-serverlist-but-retrieving-a-cant-connect-to-worldunable-to-connect-to-world-when-joining-a-server)
+- [When on a beta version of Minecraft, I cannot connect.](#when-on-a-beta-version-of-minecraft-i-cannot-connect)
+- [I can't start BedrockConnect on a Linux server that is also running the offical Minecraft Bedrock Server](#i-cant-start-bedrockconnect-on-a-linux-server-that-is-also-running-the-offical-minecraft-bedrock-server)
+
+### I'm able to get on the BedrockConnect serverlist, but retrieving a "Can't connect to world"/"Unable to connect to world" when joining a server
+- Check if the server you're trying to join is on Java Edition. If so, you will need Geyser/GeyserConnect to join that server: https://www.youtube.com/watch?v=B_oPHl5gz_c
+- Check if the server you're trying to connect to is actually online or port forwarded correctly.
+
+### When on a beta/preview version of Minecraft, I cannot connect.
+
+Beta and Preview versions are currently not supported. The library BedrockConnect uses for protocol does not actively support beta versions, as these versions are prone to change quickly before the Protocol code can be updated. To ensure things stay stable, we only release updates for release versions.
+
+
+### I can't start BedrockConnect on a Linux server that is also running the official Minecraft Bedrock Server
+
+For BedrockConnect to work correctly with any consoles, it needs to run on the default UDP/IP ports of the Bedrock Server, which are 19132 for IPv4 and 19133 for IPv6.
+
+Since around August 2019 (Server version 1.14.32.1), the Minecraft Bedrock Server software opens these ports, even though the `server.properties` file configures different ports.
+
+This conflict prevents either Server (Bedrock Server or BedrockConnect) that is started later to not work at all.
+
+This is not an error of BedrockConnect but from the Minecraft Bedrock Server, that is bug-tracked at [Mojang's Jira](https://bugs.mojang.com/browse/BDS-3989). Watch that issue to get updates on what happens there.
+
+While this bug is unresolved, there is NO way to run BedrockConnect on any server that has an actively running instance of the Minecraft Bedrock Server.
+
+# DNS Method troubleshooting
+
 - [Joining the Featured Servers still directs to the actual servers and not the serverlist...](#joining-the-featured-servers-still-directs-to-the-actual-servers-and-not-the-serverlist)
 - [It shows "Coming Soon" in the servers tab](#it-shows-coming-soon-in-the-servers-tab)
 - [The internet on my console is not working at all now...](#the-internet-on-my-console-is-not-working-at-all-now)
-- [I'm able to get on the BedrockConnect serverlist, but retrieving a "Can't connect to world"/"Unable to connect to world" when joining a server](#im-able-to-get-on-the-bedrockconnect-serverlist-but-retrieving-a-cant-connect-to-worldunable-to-connect-to-world-when-joining-a-server)
 - [I'm having connection issues on PS4/PS5](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#im-having-connection-issues-on-ps4ps5)
 - [I'm having issues on the Hive connecting to other regions](#im-having-issues-on-the-hive-connecting-to-other-regions)
-- [I can't start BedrockConnect on a Linux server that is also running the offical Minecraft Bedrock Server](#i-cant-start-bedrockconnect-on-a-linux-server-that-is-also-running-the-offical-minecraft-bedrock-server)
 - [Will I get banned for using this tool?](#will-i-get-banned-for-using-this-tool)
 - [I'm having lag issues or getting disconnected when on or trying to connect to the BedrockConnect serverlist](#im-having-lag-issues-or-getting-disconnected-when-on-or-trying-to-connect-to-the-bedrockconnect-serverlist)
-- [When on a beta version of Minecraft, I cannot connect.](#when-on-a-beta-version-of-minecraft-i-cannot-connect)
 
 ### Joining the Featured Servers still directs to the actual servers and not the serverlist...
 
@@ -63,27 +88,11 @@ If the internet on the device appears to not be connecting at all, try changing 
 - 8.8.4.4
 - 8.8.8.8
 
-### I'm able to get on the BedrockConnect serverlist, but retrieving a "Can't connect to world"/"Unable to connect to world" when joining a server
-- Check if the server you're trying to join is on Java Edition. If so, you will need Geyser/GeyserConnect to join that server: https://www.youtube.com/watch?v=B_oPHl5gz_c
-- Check if the server you're trying to connect to is actually online or port forwarded correctly.
-
 ### I'm having connection issues on PS4/PS5
 
 The main DNS 104.238.130.180 seems to have trouble on PS4/PS5, most likely due to heavy traffic. In this case, you can try connecting to one of the other serverlist servers hosted by the community: https://github.com/Pugmatt/BedrockConnect#publicly-available-bedrockconnect-instances
 
 Alternately, you can also join through the ["Add Friend" method](https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#add-friend-method) instead of the DNS method.
-
-### I can't start BedrockConnect on a Linux server that is also running the official Minecraft Bedrock Server
-
-For BedrockConnect to work correctly with any consoles, it needs to run on the default UDP/IP ports of the Bedrock Server, which are 19132 for IPv4 and 19133 for IPv6.
-
-Since around August 2019 (Server version 1.14.32.1), the Minecraft Bedrock Server software opens these ports, even though the `server.properties` file configures different ports.
-
-This conflict prevents either Server (Bedrock Server or BedrockConnect) that is started later to not work at all.
-
-This is not an error of BedrockConnect but from the Minecraft Bedrock Server, that is bug-tracked at [Mojang's Jira](https://bugs.mojang.com/browse/BDS-3989). Watch that issue to get updates on what happens there.
-
-While this bug is unresolved, there is NO way to run BedrockConnect on any server that has an actively running instance of the Minecraft Bedrock Server.
 
 ### Will I get banned for using this tool?
 
@@ -101,10 +110,6 @@ PC: https://www.youtube.com/watch?v=AW5X7-qnvLk
 Android (PS4/PS5/Xbox Only): https://www.youtube.com/watch?v=ND_VFaAXC8M
 
 iPhone (PS4/PS5/Xbox Only): https://www.youtube.com/watch?v=y2X_hhrsSAk
-
-### When on a beta/preview version of Minecraft, I cannot connect.
-
-Beta and Preview versions are currently not supported. The library BedrockConnect uses for protocol does not actively support beta versions, as these versions are prone to change quickly before the Protocol code can be updated. To ensure things stay stable, we only release updates for release versions.
 
 ### I'm having issues on the Hive connecting to other regions
 
