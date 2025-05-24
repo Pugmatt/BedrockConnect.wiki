@@ -2,12 +2,26 @@ If BedrockConnect is not working, try the following:
 
 # General Issues
 - [I'm able to get on the BedrockConnect serverlist, but retrieving a "Can't connect to world"/"Unable to connect to world" when joining a server](#im-able-to-get-on-the-bedrockconnect-serverlist-but-retrieving-a-cant-connect-to-worldunable-to-connect-to-world-when-joining-a-server)
+- [I'm having lag issues or getting disconnected when on or trying to connect to the BedrockConnect serverlist](#im-having-lag-issues-or-getting-disconnected-when-on-or-trying-to-connect-to-the-bedrockconnect-serverlist)
 - [When on a beta version of Minecraft, I cannot connect.](#when-on-a-beta-version-of-minecraft-i-cannot-connect)
 - [I can't start BedrockConnect on a Linux server that is also running the offical Minecraft Bedrock Server](#i-cant-start-bedrockconnect-on-a-linux-server-that-is-also-running-the-offical-minecraft-bedrock-server)
+- [Will I get banned for using this tool?](#will-i-get-banned-for-using-this-tool)
 
 ### I'm able to get on the BedrockConnect serverlist, but retrieving a "Can't connect to world"/"Unable to connect to world" when joining a server
 - Check if the server you're trying to join is on Java Edition. If so, you will need Geyser/GeyserConnect to join that server: https://www.youtube.com/watch?v=B_oPHl5gz_c
 - Check if the server you're trying to connect to is actually online or port forwarded correctly.
+
+### I'm having lag issues or getting disconnected when on or trying to connect to the BedrockConnect serverlist
+
+If you're experiencing lag, or getting disconnected from the server often, the BedrockConnect serverlist server might be under heavy traffic at the time or is having trouble because of your location. In this case, you can try connecting to one of the other serverlist servers hosted by the community: https://github.com/Pugmatt/BedrockConnect#publicly-available-bedrockconnect-instances
+
+If you're still experiencing issues, you can try hosting a local instance of BedrockConnect:
+
+PC: https://www.youtube.com/watch?v=AW5X7-qnvLk
+
+Android (PS4/PS5/Xbox Only): https://www.youtube.com/watch?v=ND_VFaAXC8M
+
+iPhone (PS4/PS5/Xbox Only): https://www.youtube.com/watch?v=y2X_hhrsSAk
 
 ### When on a beta/preview version of Minecraft, I cannot connect.
 
@@ -26,6 +40,11 @@ This is not an error of BedrockConnect but from the Minecraft Bedrock Server, th
 
 While this bug is unresolved, there is NO way to run BedrockConnect on any server that has an actively running instance of the Minecraft Bedrock Server.
 
+
+### Will I get banned for using this tool?
+
+This is an unofficial tool used to bypass an unsupported feature on Microsoft/Mojang's end. Use this tool at your own risk. Hundreds of thousands of players have used this service, and there haven't been any reported scenarios about anyone getting banned or systems getting bricked. That being said, nothing is guaranteed about what companies are going to do in the future, and we don't have this kind of knowledge. So use at your own risk and own discretion.
+
 # DNS Method troubleshooting
 
 - [Joining the Featured Servers still directs to the actual servers and not the serverlist...](#joining-the-featured-servers-still-directs-to-the-actual-servers-and-not-the-serverlist)
@@ -34,7 +53,6 @@ While this bug is unresolved, there is NO way to run BedrockConnect on any serve
 - [I'm having connection issues on PS4/PS5](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#im-having-connection-issues-on-ps4ps5)
 - [I'm having issues on the Hive connecting to other regions](#im-having-issues-on-the-hive-connecting-to-other-regions)
 - [Will I get banned for using this tool?](#will-i-get-banned-for-using-this-tool)
-- [I'm having lag issues or getting disconnected when on or trying to connect to the BedrockConnect serverlist](#im-having-lag-issues-or-getting-disconnected-when-on-or-trying-to-connect-to-the-bedrockconnect-serverlist)
 
 ### Joining the Featured Servers still directs to the actual servers and not the serverlist...
 
@@ -93,23 +111,6 @@ If the internet on the device appears to not be connecting at all, try changing 
 The main DNS 104.238.130.180 seems to have trouble on PS4/PS5, most likely due to heavy traffic. In this case, you can try connecting to one of the other serverlist servers hosted by the community: https://github.com/Pugmatt/BedrockConnect#publicly-available-bedrockconnect-instances
 
 Alternately, you can also join through the ["Add Friend" method](https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#add-friend-method) instead of the DNS method.
-
-### Will I get banned for using this tool?
-
-This is an unofficial tool used to bypass an unsupported feature on Microsoft/Mojang's end. Use this tool at your own risk. Hundreds of thousands of players have used this service, and there haven't been any reported scenarios about anyone getting banned or systems getting bricked. That being said, nothing is guaranteed about what companies are going to do in the future, and we don't have this kind of knowledge. So use at your own risk and own discretion.
-
-
-### I'm having lag issues or getting disconnected when on or trying to connect to the BedrockConnect serverlist
-
-If you're experiencing lag, or getting disconnected from the server often, the BedrockConnect serverlist server might be under heavy traffic at the time or is having trouble because of your location. In this case, you can try connecting to one of the other serverlist servers hosted by the community: https://github.com/Pugmatt/BedrockConnect#publicly-available-bedrockconnect-instances
-
-If you're still experiencing issues, you can try hosting a local instance of BedrockConnect:
-
-PC: https://www.youtube.com/watch?v=AW5X7-qnvLk
-
-Android (PS4/PS5/Xbox Only): https://www.youtube.com/watch?v=ND_VFaAXC8M
-
-iPhone (PS4/PS5/Xbox Only): https://www.youtube.com/watch?v=y2X_hhrsSAk
 
 ### I'm having issues on the Hive connecting to other regions
 
