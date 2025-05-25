@@ -1,6 +1,6 @@
 ***⚠️ Deprecated Database Settings ⚠️***
 
-### **5/25/2025 Update - nodb is now removed and no longer required as of BedrockConnect version 1.56.**
+### **<ins>5/25/2025 Update</ins> - nodb is now removed and no longer required as of BedrockConnect version 1.56.**
 
 The settings listed below are now considered deprecated. Although they still function as of version 1.48, functionality and support in future versions are not guaranteed.
 
