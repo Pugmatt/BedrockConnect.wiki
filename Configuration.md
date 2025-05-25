@@ -115,3 +115,15 @@ Example custom language file:
 ```
 
 Then, set ```language``` in your BedrockConnect [configuration](#configuration) to the path of the json file. (e.g. Setting through an argument to your startup script: `language=my_lang.json` Replace "my_lang" with the name of your file")
+
+# Logging Settings
+
+There's a couple of settings that can be passed-in to the startup script to customize the logging behavior.
+
+**Enable Log Files** ```-DlogFile=true```
+
+e.g. ```java -DlogFile=true -jar BedrockConnect-1.0-SNAPSHOT.jar```
+
+**Disable Colors** ```-DstripColors=true```
+
+e.g. ```java -DstripColors=true -jar BedrockConnect-1.0-SNAPSHOT.jar```
