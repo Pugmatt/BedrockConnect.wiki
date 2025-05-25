@@ -11,7 +11,7 @@ CentOS: ```sudo yum install java-1.8.0-openjdk```
 ### Download and run BedrockConnect
 Download the latest "BedrockConnect-1.0-SNAPSHOT.jar" from: https://github.com/Pugmatt/BedrockConnect/releases
 
-Run: ```java -jar BedrockConnect-1.0-SNAPSHOT.jar nodb=true```
+Run: ```java -jar BedrockConnect-1.0-SNAPSHOT.jar```
 
 (If this server is made to be accessed outside of the Linux server's network, make sure port 19132 is opened)
 
