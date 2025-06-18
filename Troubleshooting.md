@@ -1,8 +1,8 @@
-If BedrockConnect is not working, try following tips listed on this page
+_**If BedrockConnect is not working, try following tips listed on this page**_
 
-- [General Issues](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#general-issues)
-- [DNS Method Issues](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#dns-method-issues)
-- ["Add Friend" Method Issues](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#add-friend-method-issues)
+_- [General Issues](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#general-issues)_
+_- 📟 [DNS Method Issues](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#dns-method-issues)_
+_- 👥 ["Add Friend" Method Issues](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#add-friend-method-issues)_
 
 # General issues
 - [I'm able to get on the BedrockConnect serverlist, but retrieving a "Can't connect to world"/"Unable to connect to world" when joining a server](#im-able-to-get-on-the-bedrockconnect-serverlist-but-retrieving-a-cant-connect-to-worldunable-to-connect-to-world-when-joining-a-server)
@@ -49,7 +49,7 @@ While this bug is unresolved, there is NO way to run BedrockConnect on any serve
 
 This is an unofficial tool used to bypass an unsupported feature on Microsoft/Mojang's end. Use this tool at your own risk. Hundreds of thousands of players have used this service, and there haven't been any reported scenarios about anyone getting banned or systems getting bricked. That being said, nothing is guaranteed about what companies are going to do in the future, and we don't have this kind of knowledge. So use at your own risk and own discretion.
 
-# DNS Method issues
+# 📟 DNS Method issues
 
 **_NOTE: If you are currently using the DNS method and can't get it working, we also have the ["Add Friend" method](https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#add-friend-method)_**
 Or if you'd prefer to continue using the DNS method, read on:
@@ -108,7 +108,7 @@ You may notice that when joining the Hive through BedrockConnect, it will connec
   - sg.hivebedrock.network (Asia)
   - fr.hivebedrock.network (Europe)
 
-# "Add Friend" Method issues
+# 👥 "Add Friend" Method issues
 
 ### Bot is online and doesn't appear full, but hasn't added me in 5+ minutes
 The bot may be under heavy load and taking longer than usual to communicate with Microsoft's servers. If the issue persists, try an another bot gamer tag like BCMain1 or any others listed under the [community-hosted instances](https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#community-hosted-instances), or use the [DNS method](https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#dns-method) instead.
