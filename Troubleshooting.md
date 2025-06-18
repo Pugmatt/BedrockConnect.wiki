@@ -1,8 +1,18 @@
-_**If BedrockConnect is not working, try following tips listed on this page**_
 
-_- [General Issues](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#general-issues)_
-_- 📟 [DNS Method Issues](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#dns-method-issues)_
-_- 👥 ["Add Friend" Method Issues](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#add-friend-method-issues)_
+***
+
+
+
+## _**If BedrockConnect is not working, try following tips listed on this page**_
+
+### _- [General Issues](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#general-issues)_
+### _- 📟 [DNS Method Issues](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#dns-method-issues)_
+### _- 👥 ["Add Friend" Method Issues](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#add-friend-method-issues)_
+
+
+
+***
+
 
 # General issues
 - [I'm able to get on the BedrockConnect serverlist, but retrieving a "Can't connect to world"/"Unable to connect to world" when joining a server](#im-able-to-get-on-the-bedrockconnect-serverlist-but-retrieving-a-cant-connect-to-worldunable-to-connect-to-world-when-joining-a-server)
