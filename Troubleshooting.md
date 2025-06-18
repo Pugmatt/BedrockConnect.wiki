@@ -2,7 +2,7 @@ If BedrockConnect is not working, try following tips listed on this page
 
 - [General Issues](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#general-issues)
 - [DNS Method Issues](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#dns-method-issues)
-- ["Add Friend" Method Issues](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#dns-method-issues)
+- ["Add Friend" Method Issues](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#add-friend-method-issues)
 
 # General issues
 - [I'm able to get on the BedrockConnect serverlist, but retrieving a "Can't connect to world"/"Unable to connect to world" when joining a server](#im-able-to-get-on-the-bedrockconnect-serverlist-but-retrieving-a-cant-connect-to-worldunable-to-connect-to-world-when-joining-a-server)
@@ -108,7 +108,7 @@ You may notice that when joining the Hive through BedrockConnect, it will connec
   - sg.hivebedrock.network (Asia)
   - fr.hivebedrock.network (Europe)
 
-# "Add Friend" Method Issues
+# "Add Friend" Method issues
 
 ### Bot is online and doesn't appear full, but hasn't added me in 5+ minutes
 The bot may be under heavy load, and may be taking longer than usual to communicate with Xbox's servers. If the issue persists, try an another bot gamer tag like BCMain1 or any others listed under the [community-hosted instances](https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#community-hosted-instances), or use the [DNS method](https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#dns-method) instead.
