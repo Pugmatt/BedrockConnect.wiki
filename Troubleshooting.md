@@ -111,7 +111,7 @@ You may notice that when joining the Hive through BedrockConnect, it will connec
 # "Add Friend" Method issues
 
 ### Bot is online and doesn't appear full, but hasn't added me in 5+ minutes
-The bot may be under heavy load, and may be taking longer than usual to communicate with Microsoft's servers. If the issue persists, try an another bot gamer tag like BCMain1 or any others listed under the [community-hosted instances](https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#community-hosted-instances), or use the [DNS method](https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#dns-method) instead.
+The bot may be under heavy load and taking longer than usual to communicate with Microsoft's servers. If the issue persists, try an another bot gamer tag like BCMain1 or any others listed under the [community-hosted instances](https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#community-hosted-instances), or use the [DNS method](https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#dns-method) instead.
 
 ### Bot appears to be removing my follow or rejecting my friend request
 If this occurs, this means the bot is currently rate limited byMicrosoft's servers for an extended period of time due to too many friend adds for one day. Unfortunately there isn't really a fix for this and the rate limit can last a few hours, so if this occurs then try an another bot gamer tag like BCMain1 or any others listed under the [community-hosted instances](https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#community-hosted-instances), or use the [DNS method](https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#dns-method) instead.
