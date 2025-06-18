@@ -60,10 +60,6 @@ While this bug is unresolved, there is NO way to run BedrockConnect on any serve
 This is an unofficial tool used to bypass an unsupported feature on Microsoft/Mojang's end. Use this tool at your own risk. Hundreds of thousands of players have used this service, and there haven't been any reported scenarios about anyone getting banned or systems getting bricked. That being said, nothing is guaranteed about what companies are going to do in the future, and we don't have this kind of knowledge. So use at your own risk and own discretion.
 
 ## 📟DNS Method issues
-
-**_NOTE: If you are currently using the DNS method and can't get it working, we also have the ["Add Friend" method](https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#add-friend-method)_**
-Or if you'd prefer to continue using the DNS method, read on:
-
 - [Joining the Featured Servers still directs to the actual servers and not the serverlist...](#joining-the-featured-servers-still-directs-to-the-actual-servers-and-not-the-serverlist)
 - [It shows "Coming Soon" in the servers tab](#it-shows-coming-soon-in-the-servers-tab)
 - [The internet on my console is not working at all now...](#the-internet-on-my-console-is-not-working-at-all-now)
@@ -83,7 +79,7 @@ Or if you'd prefer to continue using the DNS method, read on:
   * Set the DNS directly in your router settings, using 2001:19f0:4009:4126:5400:00ff:fe22:0d52 as the primary, and 2001:4860:4860::8888 as the secondary (or any other popular DNS that supports IPv6 for the secondary)
 - Your network might be blocking the DNS. In which case, you can try setting the DNS directly in your router's settings. Where to set this would depend on what brand of router you have. (e.g. Netgear, TP-Link, etc) You can try googling "_[your router brand here]_ router how to set dns in router settings"
 
-If you're still having issues, you can also try one of the other hosted BedrockConnect instances: https://github.com/Pugmatt/BedrockConnect#publicly-available-bedrockconnect-instances
+If you're still having issues, you can try another [hosted instance](https://github.com/Pugmatt/BedrockConnect#community-hosted-instances), or use the ["Add Friend" method](https://github.com/Pugmatt/BedrockConnect#add-friend-method) instead.
 
 ### It shows "Coming Soon" in the servers tab
 
