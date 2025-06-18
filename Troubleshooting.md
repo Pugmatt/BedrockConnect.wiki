@@ -6,8 +6,8 @@
 ## _**If BedrockConnect is not working, try following tips listed on this page**_
 
 * ### [General Issues](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#general-issues)
-* ### 📟 [DNS Method Issues](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#-dns-method-issues)
-* ### 👥 ["Add Friend" Method Issues](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#-add-friend-method-issues)
+* ### 📟 [DNS Method](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#-dns-method-issues)
+* ### 👥 ["Add Friend" Method](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#-add-friend-method-issues)
 
 
 
