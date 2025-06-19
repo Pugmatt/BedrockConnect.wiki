@@ -115,7 +115,7 @@ Example custom language file:
 }
 ```
 
-Then, set ```language``` in your BedrockConnect [configuration](#configuration) to the path of the json file. (e.g. Setting through an argument to your startup script: `language=my_lang.json` Replace "my_lang" with the name of your file")
+Then, set ```language``` in your BedrockConnect configuration to the path of the json file. (e.g. Setting through an argument to your startup script: `language=my_lang.json` Replace "my_lang" with the name of your file")
 
 # Logging Settings
 
