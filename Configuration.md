@@ -1,3 +1,5 @@
+# How to configure
+
 BedrockConnect can be configured through three ways:
 
 - Through startup arguments (e.g. ```java -jar BedrockConnect-1.0-SNAPSHOT.jar user_servers=false server_limit=100```)
