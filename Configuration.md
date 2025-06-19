@@ -92,7 +92,7 @@ You can also specify groups, such as the following format:
 ]
 ```
 
-Then, set ```custom_servers``` in your BedrockConnect [configuration](#configuration) to the path of the json file. (e.g. Setting through an argument to your startup script: `custom_servers=[path to json file]`)
+Then, set ```custom_servers``` in your BedrockConnect configuration to the path of the json file. (e.g. Setting through an argument to your startup script: `custom_servers=[path to json file]`)
 
 The icon URL is not required, if omitted it will show the default icon.
 
