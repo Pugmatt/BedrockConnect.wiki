@@ -17,8 +17,8 @@
 ## General issues
 - [I'm able to get on the BedrockConnect serverlist, but retrieving a "Can't connect to world"/"Unable to connect to world" when joining a server](#im-able-to-get-on-the-bedrockconnect-serverlist-but-retrieving-a-cant-connect-to-worldunable-to-connect-to-world-when-joining-a-server)
 - [I'm having lag issues or getting disconnected when on or trying to connect to the BedrockConnect serverlist](#im-having-lag-issues-or-getting-disconnected-when-on-or-trying-to-connect-to-the-bedrockconnect-serverlist)
-- [When on a beta version of Minecraft, I cannot connect.](#when-on-a-betapreview-version-of-minecraft-i-cannot-connect)
-- [I can't start BedrockConnect on a Linux server that is also running the offical Minecraft Bedrock Server](#i-cant-start-bedrockconnect-on-a-linux-server-that-is-also-running-the-offical-minecraft-bedrock-server)
+- [When on a beta/preview version of Minecraft, I cannot connect.](#when-on-a-betapreview-version-of-minecraft-i-cannot-connect)
+- [I can't start BedrockConnect on a Linux server that is also running the offical Minecraft Bedrock Server](#i-cant-start-bedrockconnect-on-a-linux-server-that-is-also-running-the-official-minecraft-bedrock-server)
 - [Will I get banned for using this tool?](#will-i-get-banned-for-using-this-tool)
 
 ### I'm able to get on the BedrockConnect serverlist, but retrieving a "Can't connect to world"/"Unable to connect to world" when joining a server
