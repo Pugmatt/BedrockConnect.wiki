@@ -116,7 +116,7 @@ You may notice that when joining the Hive through BedrockConnect, it will connec
 
 ## 👥"Add Friend" Method issues
 
-### Bot is online and doesn't appear full, but hasn't added me in 5+ minutes
+### Bot hasn't added me in 5+ minutes
 The bot may be under heavy load and taking longer than usual to communicate with Microsoft's servers. If the issue persists, try an another bot gamer tag like BCMain1 or any others listed under the [community-hosted instances](https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#community-hosted-instances), or use the [DNS method](https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#dns-method) instead.
 
 ### Bot appears to be removing my follow or rejecting my friend request
