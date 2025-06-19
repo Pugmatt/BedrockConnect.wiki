@@ -4,7 +4,7 @@ BedrockConnect can be configured through three ways:
 
 - Through startup arguments (e.g. ```java -jar BedrockConnect-1.0-SNAPSHOT.jar user_servers=false server_limit=100```)
 
-- Configuration file, by adding the file ```config.yml``` to the root directory where your BedrockConnect jar is present, containing settings in YAML format. Example:
+- Configuration file, by adding a file ```config.yml``` to the root directory where your BedrockConnect jar is present, containing settings in YAML format. Example:
 ```
 user_servers: false
 server_limit: 100
