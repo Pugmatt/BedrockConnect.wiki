@@ -4,7 +4,7 @@
 
 The settings listed below are now considered deprecated. Although they still function as of version 1.48, functionality and support in future versions are not guaranteed.
 
-- *mysql_host, mysql_db, mysql_user, mysql_pass* - These settings are retiring, and are being replaced by the new [*db_** settings](https://github.com/Pugmatt/BedrockConnect#configuration)
+- *mysql_host, mysql_db, mysql_user, mysql_pass* - These settings are retiring, and are being replaced by the new [*db_** settings](https://github.com/Pugmatt/BedrockConnect/wiki/Configuration#list-of-settings)
 
 - *nodb* - In a later BedrockConnect version, the new planned default behavior will be to use no database without needing to set nodb to true, essentially retiring the need for nodb. (Where as the current default behavior is to attempt to connect to a MySQL database, unless nodb is set to true)
 
