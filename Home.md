@@ -5,7 +5,7 @@ This wiki contains further resources for BedrockConnect not listed directly in t
 
 # Self-Hosted Setup
  - [Hosting your own BedrockConnect instance](https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#hosting-your-own-bedrockconnect-instance)
- - [BedrockConnect Configuration/Settings](https://github.com/Pugmatt/BedrockConnect/wiki/Configuration)
+ - [Configuration/Settings](https://github.com/Pugmatt/BedrockConnect/wiki/Configuration)
  - [Setting up on Linux](https://github.com/Pugmatt/BedrockConnect/wiki/Setting-up-on-Linux)
 
  ### DNS Method
