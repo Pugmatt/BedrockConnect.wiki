@@ -2,7 +2,7 @@ The following guide will show you how to get BedrockConnect up and running along
 
 ### Install Java
 
-To install Java 8:
+To install Java 8 (Or any version higher):
 
 Ubuntu: ```sudo apt install openjdk-8-jre-headless```
 
