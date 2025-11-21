@@ -65,7 +65,6 @@ This is an unofficial tool used to bypass an unsupported feature on Microsoft/Mo
 - [The internet on my console is not working at all now...](#the-internet-on-my-console-is-not-working-at-all-now)
 - [I'm having connection issues on PS4/PS5](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting#im-having-connection-issues-on-ps4ps5)
 - [I'm having issues on the Hive connecting to other regions](#im-having-issues-on-the-hive-connecting-to-other-regions)
-- [Will I get banned for using this tool?](#will-i-get-banned-for-using-this-tool)
 
 ### Joining the Featured Servers still directs to the actual servers and not the serverlist...
 
