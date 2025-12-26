@@ -68,7 +68,8 @@ This is an unofficial tool used to bypass an unsupported feature on Microsoft/Mo
 
 ### Joining the Featured Servers still directs to the actual servers and not the serverlist...
 
-- Make sure you are not connecting to "CubeCraft" in order to enter the serverlist. The redirection for this server was recently removed from the DNS, so you will need to try connecting to one of the other featured servers in order to connect.
+- Make sure you are selecting  a redirect-compatible featured server. 
+  - Redirect-compatible servers: Mineville, Lifeboat, Enchanted, Galaxite, The Hive
 - Check if your current connected network still has the DNS settings set to the BedrockConnect IP
 - Check if the DNS is 100% correct
 - Try reloading the featured server list a couple of times, as Minecraft itself can glitch when trying to load the featured server list. In Minecraft, hit B until your back to the main screen, then go back to servers. This will reload the featured servers tab.
