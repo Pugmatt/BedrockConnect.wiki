@@ -22,8 +22,8 @@
 - [Will I get banned for using this tool?](#will-i-get-banned-for-using-this-tool)
 
 ### I'm able to get on the BedrockConnect serverlist, but retrieving a "Can't connect to world"/"Unable to connect to world" when joining a server
-- Check if the server you're trying to join is on Java Edition. If so, you will need Geyser/GeyserConnect to join that server: https://www.youtube.com/watch?v=B_oPHl5gz_c
 - Check if the server you're trying to connect to is actually online or port forwarded correctly.
+- Check if the server you're trying to join is on Java Edition. If so, you will need Geyser/GeyserConnect to join that server: https://www.youtube.com/watch?v=B_oPHl5gz_c
 
 ### I'm having lag issues or getting disconnected when on or trying to connect to the BedrockConnect serverlist
 
