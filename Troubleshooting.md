@@ -96,12 +96,12 @@ You can try the following to fix it:
 If the internet on the device appears to not be connecting at all, try changing your secondary DNS to another public DNS, such as one of the following:
 - 1.1.1.1
 - 1.0.0.1
-- 8.8.4.4
 - 8.8.8.8
+- 8.8.4.4
 
 ### I'm having connection issues on PS4/PS5
 
-The main DNS 104.238.130.180 seems to have trouble on PS4/PS5. In this case, you can try setting the primary DNS address to 45.55.68.52, or one of the other serverlist servers hosted by the community: https://github.com/Pugmatt/BedrockConnect#publicly-available-bedrockconnect-instances
+The main DNS 104.238.130.180 seems to have trouble on PS4/PS5. In this case, you can try setting the primary DNS address to 45.55.68.52, or one of the other serverlist servers hosted by the community: https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#community-hosted-instances
 
 ### I'm having issues on the Hive connecting to other regions
 
