@@ -29,13 +29,7 @@
 
 If you're experiencing lag, or getting disconnected from the server often, the BedrockConnect serverlist server might be under heavy traffic at the time or is having trouble because of your location. In this case, you can try connecting to one of the other serverlist servers hosted by the community: https://github.com/Pugmatt/BedrockConnect#publicly-available-bedrockconnect-instances
 
-If you're still experiencing issues, you can try hosting a local instance of BedrockConnect:
-
-PC: https://www.youtube.com/watch?v=AW5X7-qnvLk
-
-Android (PS4/PS5/Xbox Only): https://www.youtube.com/watch?v=ND_VFaAXC8M
-
-iPhone (PS4/PS5/Xbox Only): https://www.youtube.com/watch?v=y2X_hhrsSAk
+If you're still experiencing issues, you can try [hosting a local instance of BedrockConnect](https://github.com/Pugmatt/BedrockConnect?tab=readme-ov-file#hosting-your-own-bedrockconnect-instance)
 
 ### When on a beta/preview version of Minecraft, I cannot connect.
 
