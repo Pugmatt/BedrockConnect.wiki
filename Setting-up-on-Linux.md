@@ -1,12 +1,14 @@
 The following guide will show you how to get BedrockConnect up and running along with a way to connect to BedrockConnect on console (Through 'Add Friend' method or DNS method)
 
-### Install Java
+### Install Java (version 8 or higher)
 
-To install Java 8 (Or any version higher):
+Run the package install command:
 
-Ubuntu: ```sudo apt install openjdk-8-jre-headless```
+Ubuntu/Debian: ```sudo apt install default-jdk```
 
-CentOS: ```sudo yum install java-1.8.0-openjdk```
+CentOS: ```sudo yum install java-17-openjdk-deve```
+
+Arch: ```sudo pacman -S jdk-openjdk```
 
 ### Download and run BedrockConnect
 Download the latest "BedrockConnect-1.0-SNAPSHOT.jar" from: https://github.com/Pugmatt/BedrockConnect/releases
