@@ -42,6 +42,11 @@ server_limit: 100
 | store_display_names | If true, player displays names will be included in the stored player data.                                                                                                                                                       | true            |
 | packet_limit        | Number of datagram packets each address can send within one tick (10ms)                                                                                                                                                          | 200             |
 | global_packet_limit | Number of all datagrams that will be handled within one tick (10ms) before server starts dropping any incoming data.                                                                                                             | 100000          |
+| net_mode | Networking mode used for how players connection. Values: nethernet, raknet, both                                                                                              | nethernet      |
+| webrtc_port | The UDP port for the WebRTC connection when NetherNet is enabled (If net_mode is set to 'both', this number must be different from the setting 'port')                                                                                               | 19132          |
+| stun_discovery | Finds this server's public address through STUN when NetherNet is enabled                                                                                         | true          |
+| advertise_addresses | Manually specify addresses to send to connecting players for the NetherNet WebRTC connection. Leave empty to use this machine's own address or find through STUN if stun discovery is enabled.  |           |
+| stun_servers | Specify servers to use for STUN discovery. Leave empty to use default (stun:stun.cloudflare.com:3478, stun:stun.l.google.com:19302)  |           |
 
 # Defining custom servers
 
